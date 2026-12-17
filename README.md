@@ -44,3 +44,4 @@ This repository contains a mix of software code and documentation assets, licens
 
 * All source code files are licensed under the **[Apache License 2.0](LICENSE)**.
 * All documentation, media, and design assets are licensed under the **[Creative Commons Attribution 4.0 International License (CC-BY-4.0)](CC-BY-4.0)**.
+
